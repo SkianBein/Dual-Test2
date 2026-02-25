@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="DUAL Studios — Video production company and collaborative studio in St. Paul, MN.">
+  <title>DUAL STUDIOS</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,700;1,9..40,400&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<!-- ═══ NAV ═══ -->
+<nav id="mainNav">
+  <a href="#" class="nav-logo" onclick="closeCaseStudy();">
+    <img src="https://images.squarespace-cdn.com/content/v1/641356e67432590da9459404/0bfefeed-6bce-4974-a3f3-7e1faa5aab5a/Dual_Logo_Smoke-Iron.png?format=750w" alt="DUAL STUDIOS" width="160" height="28">
+  </a>
+  <div class="nav-links">
+    <a href="#work">Work</a>
+    <a href="#services">Services</a>
+    <a href="#studio">Studio</a>
+    <a href="#about">About</a>
+    <a href="#contact" class="nav-cta-btn">Start a Project</a>
+  </div>
+  <div class="burger"><div></div><div></div><div></div></div>
+</nav>
+<div class="mobile-nav">
+  <a href="#work">Work</a>
+  <a href="#services">Services</a>
+  <a href="#studio">Studio</a>
+  <a href="#about">About</a>
+  <a href="#contact">Contact</a>
+</div>
+
+<!-- ═══ CASE STUDY OVERLAY ═══ -->
+<div class="case-study-overlay" id="caseStudy">
+  <button class="cs-back" onclick="closeCaseStudy()">
+    <svg viewBox="0 0 24 24"><path d="M19 12H5M12 5l-7 7 7 7"/></svg> Back to Work
+  </button>
+  <div class="cs-hero">
+    <div class="cs-hero-bg" id="csBg"></div>
+    <div class="cs-hero-content">
+      <div class="cs-hero-label">Featured Project</div>
+      <h1 class="cs-hero-title" id="csTitle"></h1>
+      <p class="cs-hero-desc" id="csDesc"></p>
+      <div class="cs-hero-tags" id="csTags"></div>
+    </div>
+  </div>
+  <div class="cs-body">
+    <div class="cs-video" id="csVideo"></div>
+    <h2 class="cs-section-title">Project Overview</h2>
+    <p class="cs-text" id="csOverview"></p>
+    <div class="cs-details" id="csDetails"></div>
+    <h2 class="cs-section-title">Process &amp; Highlights</h2>
+    <p class="cs-text" id="csProcess"></p>
+    <div class="cs-cta-row">
+      <a href="#contact" class="btn btn-gold" onclick="closeCaseStudy()">Start Your Project</a>
+    </div>
+  </div>
+</div>
+
+<!-- ═══ MAIN PAGE ═══ -->
+<div id="mainPage">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-content">
+      <img class="hero-logo" src="https://images.squarespace-cdn.com/content/v1/641356e67432590da9459404/0bfefeed-6bce-4974-a3f3-7e1faa5aab5a/Dual_Logo_Smoke-Iron.png?format=1500w" alt="DUAL STUDIOS" width="300" height="52">
+      <h1 class="hero-tagline">Where <span class="accent">Balance</span> Meets Bold</h1>
+      <div class="duality-strip">
+        <div class="duality-col">
+          <div class="label">Left Brain</div>
+          <div class="flip-word" id="flipLeft">
+            <span class="active">Account</span><span>Strategy</span><span>Logic</span><span>Commercial</span>
+          </div>
+        </div>
+        <div class="duality-col">
+          <svg class="dual-chevron" width="36" height="30" viewBox="0 0 36 30" fill="none">
+            <path d="M18 2 L2 22 L10 22 L18 10 L26 22 L34 22 Z" fill="#c9a96e" opacity=".8"/>
+          </svg>
+        </div>
+        <div class="duality-col">
+          <div class="label">Right Brain</div>
+          <div class="flip-word" id="flipRight">
+            <span class="active">Creative</span><span>Vision</span><span>Emotion</span><span>Social</span>
+          </div>
+        </div>
+      </div>
+      <p class="hero-sub">Video Production &amp; Collaborative Studio — St. Paul, MN</p>
+      <div class="hero-ctas">
+        <a href="#contact" class="btn btn-gold">Start a Project</a>
+        <a href="#work" class="btn btn-outline">View Our Work</a>
+      </div>
+    </div>
+    <div class="scroll-line"></div>
+  </section>
+
+  <!-- CLIENTS -->
+  <section class="clients">
+    <div class="section-tag" style="text-align:center;display:block">Trusted By</div>
+    <div class="marquee-wrap"><div class="marquee">
+      <img src="https://images.squarespace-cdn.com/content/v1/641356e67432590da9459404/c44f7483-ff51-499a-8f85-08cc2a2a18b6/Red-Bull-logo.png?format=300w" alt="Red Bull" height="32">
+      <img src="https://images.squarespace-cdn.com/content/v1/641356e67432590da9459404/63e88da4-ebb0-46e4-942b-e67ce1a91c23/Bvlgari-Logo+%281%29.png?format=300w" alt="Bulgari" height="32">
+      <img src="https://images.squarespace-cdn.com/content/v1/641356e67432590da9459404/c25de9e6-e99e-4576-952f-c4e25dfbc9b2/Lululemon-Symbol.png?format=300w" alt="Lululemon" height="32">
+      <img src="https://images.squarespace-cdn.com/content/v1/641356e67432590da9459404/71a79bd1-a319-4b5c-a68a-f6acb82e5f00/United-Healthcare-Logo.png?format=300w" alt="UnitedHealthcare" height="32">
+      <img src="https://images.squarespace-cdn.com/content/v1/641356e67432590da9459404/f4f25c94-ceea-4bd6-bf5d-e6e01226e47f/WiedenKennedy.png?format=300w" alt="Wieden+Kennedy" height="32">
+      <img src="https://images.squarespace-cdn.com/content/v1/641356e67432590da9459404/4283ca62-ee3a-4862-9a0e-6506a8da90e5/tedx-logo.png?format=300w" alt="TEDx" height="32">
+      <!-- duplicate for seamless loop -->
+      <img src="https://images.squarespace-cdn.com/content/v1/641356e67432590da9459404/c44f7483-ff51-499a-8f85-08cc2a2a18b6/Red-Bull-logo.png?format=300w" alt="Red Bull" height="32">
+      <img src="https://images.squarespace-cdn.com/content/v1/641356e67432590da9459404/63e88da4-ebb0-46e4-942b-e67ce1a91c23/Bvlgari-Logo+%281%29.png?format=300w" alt="Bulgari" height="32">
+      <img src="https://images.squarespace-cdn.com/content/v1/641356e67432590da9459404/c25de9e6-e99e-4576-952f-c4e25dfbc9b2/Lululemon-Symbol.png?format=300w" alt="Lululemon" height="32">
+      <img src="https://images.squarespace-cdn.com/content/v1/641356e67432590da9459404/71a79bd1-a319-4b5c-a68a-f6acb82e5f00/United-Healthcare-Logo.png?format=300w" alt="UnitedHealthcare" height="32">
+      <img src="https://images.squarespace-cdn.com/content/v1/641356e67432590da9459404/f4f25c94-ceea-4bd6-bf5d-e6e01226e47f/WiedenKennedy.png?format=300w" alt="Wieden+Kennedy" height="32">
+      <img src="https://images.squarespace-cdn.com/content/v1/641356e67432590da9459404/4283ca62-ee3a-4862-9a0e-6506a8da90e5/tedx-logo.png?format=300w" alt="TEDx" height="32">
+    </div></div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about container reveal" id="about">
+    <div>
+      <div class="section-tag">About</div>
+      <h2 class="about-headline">An <em>identical twin</em> powered studio bringing decades of expertise to your brand</h2>
+    </div>
+    <div>
+      <p class="about-text">DUAL is a video production company and collaborative studio built on the premise that balance and collaboration are paramount to achieving greatness. Founded by identical twins Sam and Ben Brodsky, we bring complementary strengths — business strategy meets creative vision — to every project.</p>
+      <p class="about-text">We help you drive attention, build trust, and support real business goals. From international brands like Breitling and Coca-Cola to local innovators, we create content that generates leads, boosts engagement, and delivers ROI.</p>
+      <div class="stats-row">
+        <div><div class="stat-val">7+</div><div class="stat-lbl">Years in the industry</div></div>
+        <div><div class="stat-val">200+</div><div class="stat-lbl">Projects completed</div></div>
+        <div><div class="stat-val">50M+</div><div class="stat-lbl">Views generated</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- JOURNEY -->
+  <section class="journey reveal">
+    <div class="journey-inner container">
+      <div class="section-tag">How We Think</div>
+      <h2 class="journey-headline">We Help You During The Buyer's Journey</h2>
+      <p class="journey-sub">We create content that guides your audience from first awareness through emotional connection to confident commitment.</p>
+      <div class="journey-chart">
+        <svg viewBox="0 0 1000 300" fill="none">
+          <line x1="0" y1="150" x2="1000" y2="150" stroke="#3a3a3a" stroke-width="1" stroke-dasharray="6 4" opacity=".5"/>
+          <text x="12" y="140" fill="#6b6b6b" font-size="10" font-family="DM Sans" letter-spacing="2">EMOTIONAL</text>
+          <text x="12" y="168" fill="#6b6b6b" font-size="10" font-family="DM Sans" letter-spacing="2">COGNITIVE</text>
+          <defs><linearGradient id="cg" x1="0" y1="0" x2="1000" y2="0"><stop offset="0%" stop-color="#c9a96e" stop-opacity=".3"/><stop offset="25%" stop-color="#c9a96e"/><stop offset="75%" stop-color="#c9a96e"/><stop offset="100%" stop-color="#c9a96e" stop-opacity=".6"/></linearGradient></defs>
+          <path d="M40 200 C120 200,160 40,250 50 C340 60,400 250,520 260 C640 270,660 180,700 160 C740 140,780 80,830 90 C880 100,900 220,940 180 C960 160,970 150,990 150" stroke="url(#cg)" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+          <circle cx="250" cy="50" r="5" fill="#c9a96e"/><text x="195" y="32" fill="#ece8e1" font-size="11" font-family="DM Sans">Emotional Connection</text>
+          <circle cx="520" cy="260" r="5" fill="#c9a96e"/><text x="462" y="288" fill="#ece8e1" font-size="11" font-family="DM Sans">Cognitive Country</text>
+          <circle cx="700" cy="160" r="5" fill="#c9a96e"/><text x="656" y="145" fill="#ece8e1" font-size="11" font-family="DM Sans">Shared Vision</text>
+          <circle cx="830" cy="90" r="5" fill="#c9a96e"/><text x="780" y="72" fill="#ece8e1" font-size="11" font-family="DM Sans">Last Minute Fear</text>
+          <circle cx="940" cy="180" r="5" fill="#c9a96e"/><text x="898" y="208" fill="#ece8e1" font-size="11" font-family="DM Sans">Commitment</text>
+          <text x="960" y="152" fill="#c9a96e" font-size="16" font-family="Instrument Serif" font-weight="700">"YES"</text>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- WORK -->
+  <section class="work container" id="work">
+    <div class="work-header reveal">
+      <div><div class="section-tag">Portfolio</div><h2 class="work-title">Featured Work</h2></div>
+    </div>
+    <div class="filter-tabs reveal">
+      <button class="filter-tab active" data-filter="all">All</button>
+      <button class="filter-tab" data-filter="commercial">Commercial</button>
+      <button class="filter-tab" data-filter="social">Social</button>
+      <button class="filter-tab" data-filter="event">Event</button>
+      <button class="filter-tab" data-filter="drone">Drone</button>
+      <button class="filter-tab" data-filter="documentary">Documentary</button>
+      <button class="filter-tab" data-filter="experimental">Experimental</button>
+    </div>
+    <div class="work-grid reveal" id="workGrid">
+      <!-- Cards injected by js/main.js from js/projects.js -->
+    </div>
+    <button class="more-btn">View All Projects</button>
+  </section>
+
+  <!-- NUMBERS -->
+  <section class="numbers reveal">
+    <div class="numbers-inner">
+      <div class="section-tag">Why Us</div>
+      <h2 class="numbers-headline">Numbers Don't Lie</h2>
+      <div class="numbers-grid">
+        <div><div class="num-val">50M+</div><div class="num-desc">Views on content we create</div></div>
+        <div><div class="num-val">7+</div><div class="num-desc">Years of experience</div></div>
+        <div><div class="num-val">200+</div><div class="num-desc">Projects delivered</div></div>
+        <div><div class="num-val">100%</div><div class="num-desc">Client satisfaction</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="services container reveal" id="services">
+    <div class="section-tag">Services</div>
+    <h2 class="services-title">How We Can Help</h2>
+    <div class="service-row"><div class="svc-num">01</div><div class="svc-name">Commercial Production</div><div class="svc-desc">Cut through the noise with ads that get you seen and drive conversions. From concept to delivery, we produce cinematic commercials that elevate your brand.</div></div>
+    <div class="service-row"><div class="svc-num">02</div><div class="svc-name">Social &amp; Digital Content</div><div class="svc-desc">Platform-native content designed for TikTok, Instagram, YouTube, and LinkedIn that actually performs and boosts shares for viral reach.</div></div>
+    <div class="service-row"><div class="svc-num">03</div><div class="svc-name">Event &amp; Documentary</div><div class="svc-desc">Live event coverage, recap videos, and documentary filmmaking that captures authentic stories and builds emotional connections.</div></div>
+    <div class="service-row"><div class="svc-num">04</div><div class="svc-name">FPV Drone</div><div class="svc-desc">FPV drones allow the viewer to experience the world like never seen before. DUAL is one of the only production companies in the nation offering this cinematic service.</div></div>
+    <div class="service-row"><div class="svc-num">05</div><div class="svc-name">Post-Production</div><div class="svc-desc">Over a decade of post experience with 2 editing suites and 8GB fiber speeds. Editing, color grading, sound design, and VFX that transforms raw footage.</div></div>
+  </section>
+
+  <!-- PROCESS -->
+  <section class="process reveal">
+    <div class="container">
+      <div class="section-tag" style="text-align:center">Process</div>
+      <h2 class="process-title">How We Work</h2>
+      <div class="process-grid">
+        <div class="step"><div class="step-num">STEP 01</div><div class="step-name">Discovery</div><div class="step-text">Understanding your goals, pain points, audience, and developing strategy.</div></div>
+        <div class="step"><div class="step-num">STEP 02</div><div class="step-name">Concept Development</div><div class="step-text">We collaborate with your team to shape concepts that align with your brand and drive ROI.</div></div>
+        <div class="step"><div class="step-num">STEP 03</div><div class="step-name">Production</div><div class="step-text">Studio shoots to on-location — we handle logistics while your vision comes to life.</div></div>
+        <div class="step"><div class="step-num">STEP 04</div><div class="step-name">Post-Production</div><div class="step-text">Expert editing, color grading, sound design. Platform-ready content across all channels.</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STUDIO -->
+  <section class="studio container reveal" id="studio">
+    <img class="studio-img" src="https://images.squarespace-cdn.com/content/v1/641356e67432590da9459404/8652c515-652b-4cd8-8cca-6638587043a1/230324_STUDIO_CHARLES_361.jpg" alt="DUAL Studios">
+    <div>
+      <div class="section-tag">Studio</div>
+      <h2 class="studio-headline">5,000 Sq Ft of Creative Space — Now Available for Rent</h2>
+      <p class="studio-text">Our multi-use studio on the second floor of our Saint Paul facility features a unique shooting space, prep kitchen, production equipment, backdrops, and a full bar with electrical.</p>
+      <div class="studio-features">
+        <div class="studio-feat">10+ backdrop colors</div>
+        <div class="studio-feat">8GB fiber up/down</div>
+        <div class="studio-feat">120" projector</div>
+        <div class="studio-feat">Full lighting kit</div>
+        <div class="studio-feat">C-stands &amp; grip</div>
+        <div class="studio-feat">Prep kitchen &amp; bar</div>
+      </div>
+      <a href="#contact" class="btn btn-outline" style="margin-top:40px">Book the Studio</a>
+    </div>
+  </section>
+
+  <!-- TESTIMONIAL -->
+  <section class="testimonial reveal">
+    <div class="testimonial-inner">
+      <div class="section-tag">Testimonials</div>
+      <div style="margin-top:40px">
+        <span class="quote-mark">&ldquo;</span>
+        <p class="testimonial-quote">Working with DUAL has brought real results to our business. The creative quality they bring to every project is unmatched. A true creative partner.</p>
+      </div>
+      <div class="testimonial-author">
+        <div class="testimonial-name">Dual Studios Clients</div>
+        <div class="testimonial-role">Breitling &middot; Red Bull &middot; Lululemon &middot; Wieden+Kennedy &amp; more</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="faq reveal">
+    <div class="faq-inner">
+      <div class="section-tag" style="text-align:center">FAQ</div>
+      <h2 class="faq-title">Got Questions?</h2>
+      <div class="faq-item"><div class="faq-q"><h3>What's your typical process for a new project?</h3><span class="faq-icon">+</span></div><div class="faq-a"><p>Discovery to understand your goals, then strategy, concept, production, and post — keeping you in the loop at every stage.</p></div></div>
+      <div class="faq-item"><div class="faq-q"><h3>How long does a project usually take?</h3><span class="faq-icon">+</span></div><div class="faq-a"><p>We move fast — as fast as you need. Timing is scoped to your needs, whether it's a single hero piece or a repeatable content system.</p></div></div>
+      <div class="faq-item"><div class="faq-q"><h3>Do you offer packages or custom quotes?</h3><span class="faq-icon">+</span></div><div class="faq-a"><p>Both. Starter packages for simplicity, custom quotes for unique needs. Tell us what you're planning.</p></div></div>
+      <div class="faq-item"><div class="faq-q"><h3>Can you work with our existing marketing team?</h3><span class="faq-icon">+</span></div><div class="faq-a"><p>Absolutely. We seamlessly integrate with your team from idea to execution to delivery.</p></div></div>
+      <div class="faq-item"><div class="faq-q"><h3>What sets DUAL apart?</h3><span class="faq-icon">+</span></div><div class="faq-a"><p>The duality in our name is our superpower. Strategic left brain meets creative right brain, plus our own studio, FPV drones, and in-house post team.</p></div></div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-section reveal" id="contact">
+    <div class="cta-inner">
+      <h2 class="cta-headline">Let's Work Together</h2>
+      <p class="cta-sub">Don't settle for mediocre video. Partner with a team that's delivered for Breitling, Red Bull, Lululemon, and more.</p>
+      <a href="mailto:sam@dualstudios.co" class="btn btn-gold">Get In Touch</a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-top container">
+      <div>
+        <div class="footer-logo"><img src="https://images.squarespace-cdn.com/content/v1/641356e67432590da9459404/0bfefeed-6bce-4974-a3f3-7e1faa5aab5a/Dual_Logo_Smoke-Iron.png?format=500w" alt="DUAL" width="140" height="24"></div>
+        <p class="footer-desc">A video production company and collaborative studio in St.&nbsp;Paul,&nbsp;MN.</p>
+      </div>
+      <div class="footer-col"><h4>Links</h4><a href="#work">Work</a><a href="#services">Services</a><a href="#studio">Studio</a><a href="#about">About</a><a href="#contact">Contact</a></div>
+      <div class="footer-col"><h4>Services</h4><a href="#services">Commercial</a><a href="#services">Social &amp; Digital</a><a href="#services">Event &amp; Doc</a><a href="#services">FPV Drone</a><a href="#services">Post-Production</a></div>
+      <div class="footer-col"><h4>Contact</h4><a href="mailto:sam@dualstudios.co">sam@dualstudios.co</a><a href="tel:+16123883596">(612) 388-3596</a><a>360 Toronto St, St.&nbsp;Paul, MN 55102</a><div style="display:flex;gap:16px;margin-top:16px"><a href="https://www.instagram.com/dualstudios.co/" target="_blank">Instagram</a><a href="https://www.linkedin.com/company/dualstudios" target="_blank">LinkedIn</a></div></div>
+    </div>
+    <div class="footer-bottom container">
+      <span>&copy; 2026 Dual Studios. All rights reserved.</span>
+      <a href="#">Privacy Policy</a>
+    </div>
+  </footer>
+
+</div><!-- /mainPage -->
+
+<!-- JS: projects data first, then main logic -->
+<script src="js/projects.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
